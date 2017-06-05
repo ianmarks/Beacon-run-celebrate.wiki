@@ -1,0 +1,3 @@
+Welcome to the Beacon-run-celebrate wiki!
+The conversation so far is about an app that records runs completed and sends information about the run to locations that allow the run to be celebrated. Potential locations for celebrations include the live boards around simplyhealth buildings, Simpl-e. The beacons would be used to highlight leaving the building on a run or returning from a run. 
+We have identified so far that the app would most likely need to be told that the person is about to go for a run before they move out of range of any beacons used. We are also assuming that an individual would take their phone with them on the a run. This might scupper our initial plan straight away so we need to get information from runners on this.
